@@ -1,0 +1,122 @@
+
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Free Coding Academy</title>
+<style>
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family:Arial,sans-serif;
+  background:#f3f6ff;
+  color:#172554;
+}
+header{
+  background:#142b55;
+  color:white;
+  padding:25px 15px;
+  text-align:center;
+}
+header h1{margin:0;font-size:28px}
+nav{
+  background:#203e70;
+  padding:14px;
+  text-align:center;
+}
+nav a{
+  color:white;
+  text-decoration:none;
+  margin:10px;
+}
+.hero{
+  text-align:center;
+  padding:55px 15px;
+  background:#dce8ff;
+}
+.hero h2{font-size:32px}
+button{
+  background:#245bd6;
+  color:white;
+  border:0;
+  padding:13px 22px;
+  border-radius:8px;
+  font-size:16px;
+}
+.container{
+  max-width:900px;
+  margin:25px auto;
+  padding:15px;
+}
+.card{
+  background:white;
+  padding:22px;
+  margin:15px 0;
+  border-radius:12px;
+  box-shadow:0 3px 12px #0001;
+}
+footer{
+  background:#142b55;
+  color:white;
+  text-align:center;
+  padding:22px;
+}
+</style>
+</head>
+<body>
+
+<header>
+<h1>🎓 Free Coding Academy</h1>
+<p>Learn Coding for Free!</p>
+</header>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#courses">Courses</a>
+<a href="#about">About</a>
+</nav>
+
+<section class="hero" id="home">
+<h2>Welcome to Free Coding Academy!</h2>
+<p>Start your coding journey today.</p>
+<button onclick="welcome()">Start Learning</button>
+</section>
+
+<div class="container" id="courses">
+<h2>Our Free Courses</h2>
+
+<div class="card">
+<h3>🌐 HTML Course</h3>
+<p>Learn how to create your first website.</p>
+</div>
+
+<div class="card">
+<h3>🎨 CSS Course</h3>
+<p>Learn how to design beautiful websites.</p>
+</div>
+
+<div class="card">
+<h3>⚡ JavaScript Course</h3>
+<p>Learn how to make websites interactive.</p>
+</div>
+
+<div class="card" id="about">
+<h2>About Us</h2>
+<p>Free Coding Academy is a place where everyone can start learning coding for free.</p>
+</div>
+</div>
+
+<footer>
+<p>© 2026 Free Coding Academy</p>
+<p>Learn • Practice • Create</p>
+</footer>
+
+<script>
+function welcome(){
+ alert("Welcome to Free Coding Academy! Let's learn coding.");
+}
+</script>
+
+</body>
+</html>
